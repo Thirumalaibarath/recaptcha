@@ -9,8 +9,6 @@ lifecycleRuntimeKtx = "2.6.1"
 activityCompose = "1.10.1"
 composeBom = "2024.09.00"
 playServicesSafetynet = "18.1.0"
-playServicesRecaptcha = "17.1.0"
-recaptcha = "18.8.0-beta02"
 recaptchaVersion = "18.7.1"
 
 [libraries]
@@ -29,8 +27,6 @@ androidx-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-man
 androidx-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
 androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
 play-services-safetynet = { group = "com.google.android.gms", name = "play-services-safetynet", version.ref = "playServicesSafetynet" }
-play-services-recaptcha = { group = "com.google.android.gms", name = "play-services-recaptcha", version.ref = "playServicesRecaptcha" }
-recaptcha = { group = "com.google.android.recaptcha", name = "recaptcha", version.ref = "recaptcha" }
 google-recaptcha = { group = "com.google.android.recaptcha", name = "recaptcha", version.ref = "recaptchaVersion" }
 
 [plugins]
